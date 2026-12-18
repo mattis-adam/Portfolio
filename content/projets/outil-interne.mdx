@@ -1,0 +1,50 @@
+---
+titre: "[Outil de gestion interne]"
+resume: "[Une application interne pour une PME du secteur [secteur], qui remplace [l'ancien processus] par [ce que fait l'outil].]"
+annee: 2026
+ordre: 1
+phare: true
+confidentiel: true
+contexte: "Application interne — PME du secteur [secteur]"
+role: "[Conception et développement full-stack]"
+duree: "[X mois]"
+equipe: "[X personnes]"
+stack: ["Next.js", "[Node.js]", "[PostgreSQL]"]
+architecture: ["Interface", "API REST", "Base SQL"]
+chiffre: { valeur: "[−X %]", libelle: "[de temps de traitement]" }
+preuves:
+  - { label: "Version clean-room", href: "https://github.com/[pseudo]/[depot]" }
+---
+
+## Problème
+
+[Décris la situation de départ : qui utilisait quoi, ce qui prenait du temps, ce qui provoquait des erreurs. Reste générique sur l'entreprise, précis sur la technique.]
+
+## Architecture
+
+<ArchitectureDiagram nodes="Utilisateurs, Interface Next.js, API, Base de données" />
+
+[Explique le chemin d'une requête : ce qui est synchrone, ce qui part en tâche de fond, où sont le cache et l'authentification. Schéma neutre : aucun nom d'outil interne ni de client.]
+
+## Compromis
+
+| Choix | Alternative écartée | Pourquoi |
+| --- | --- | --- |
+| [Base relationnelle] | [Base NoSQL] | [Les données sont très liées entre elles.] |
+| [Tâches en file d'attente] | [Traitement direct] | [Les exports bloquaient l'interface.] |
+
+## Résultats
+
+- [−X %] [de temps de traitement par dossier]
+- [X] [utilisateurs quotidiens]
+
+## En production
+
+- **Fiabilité :** [sauvegardes, reprise après erreur, tests automatisés]
+- **Sécurité :** [authentification, droits par rôle]
+- **Monitoring :** [logs, alertes]
+- **À 10 fois la charge :** [ce qui casserait en premier, et comment tu le corrigerais]
+
+## Avec le recul
+
+[Une ou deux décisions que tu changerais aujourd'hui, et pourquoi.]

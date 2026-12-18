@@ -1,0 +1,51 @@
+/*
+ * Design tokens du portfolio — source unique de vérité.
+ * Le code n'utilise JAMAIS une couleur en dur : toujours un rôle (--text, --accent…).
+ * Changer de thème = changer la valeur des rôles, sans toucher aux composants.
+ * Valeurs : voir le design system (Graphite + accent Champagne).
+ */
+
+/* Thème sombre (thème principal, conçu en premier) */
+:root,
+[data-theme="dark"] {
+  --bg: #0b0b0b;
+  --bg-alt: #1f1f1e;
+  --surface: #141414;
+  --border: #333331;
+  --border-strong: #4d4d4a;
+  --text: #eeeeeb;
+  --text-secondary: #bdbdb7;
+  --text-tertiary: #8e8e89;
+  --accent: #c8b48a; /* Champagne — ≈ 9,7:1 sur --bg */
+  --accent-soft: #7a6238; /* décor seulement, jamais pour du texte */
+  --success: #7fbf9e;
+  --error: #e08a8a;
+  color-scheme: dark;
+}
+
+/* Thème clair */
+[data-theme="light"] {
+  --bg: #f7f7f5;
+  --bg-alt: #eeeeeb;
+  --surface: #ffffff;
+  --border: #dcdcd7;
+  --border-strong: #bdbdb7;
+  --text: #141414;
+  --text-secondary: #4d4d4a;
+  --text-tertiary: #6b6b67;
+  --accent: #7a6238; /* ≈ 5,4:1 sur --bg */
+  --accent-soft: #c8b48a;
+  --success: #2f6b4f;
+  --error: #9b2c2c;
+  color-scheme: light;
+}
+
+:root {
+  /* Mouvement */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-base: 400ms;
+  --duration-slow: 800ms;
+  --duration-cinematic: 1200ms;
+}
