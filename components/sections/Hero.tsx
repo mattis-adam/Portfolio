@@ -3,12 +3,11 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { SplitHeading } from "@/components/motion/SplitHeading";
 
-/** Hero typographique : nom, accroche, deux actions, bandeau d'infos. Pas de 3D ici (elle est dans l'interlude). */
 export function Hero() {
   const infos = [
-    { label: "Basé à", value: `${site.city}, France` },
-    { label: "Stack", value: "Next.js · TypeScript · [Node.js]" },
-    { label: "Disponibilité", value: "[Dès maintenant]" },
+    { label: "Based at", value: `${site.city}, ${site.country}` },
+    { label: "Stack", value: "C#· Blazor · .Net" },
+    { label: "Availability", value: `${site.availability}` },
   ];
   return (
     <section id="top" className="pt-32 pb-16 lg:pt-44">
@@ -16,7 +15,7 @@ export function Hero() {
         <div className="flex max-w-4xl flex-col gap-8">
           <p className="label">Portfolio — {site.year}</p>
           <SplitHeading className="text-display font-medium">
-            Mattis <span className="text-text-tertiary">[Nom]</span>
+            Mattis <span className="text-text-tertiary">Lefranc-Adam</span>
           </SplitHeading>
           <p className="max-w-[34ch] text-body-lg text-text-secondary">{site.tagline}</p>
           <div className="flex flex-wrap gap-4">

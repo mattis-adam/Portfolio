@@ -11,7 +11,6 @@ import { Timeline } from "@/components/sections/Timeline";
 import { SkillsGrid } from "@/components/sections/SkillsGrid";
 import { Reveal } from "@/components/motion/Reveal";
 
-/** Accueil : un Server Component qui assemble des sections. */
 export default async function Home() {
   const projets = await getFeaturedProjects();
   return (

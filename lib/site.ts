@@ -1,20 +1,23 @@
 /** Informations globales du site. Remplace les valeurs entre crochets. */
 export const site = {
-  name: "Mattis [Nom]",
+  name: "Mattis Lefranc-Adam",
   role: "Développeur full-stack",
   tagline:
-    "Développeur full-stack, spécialisé dans les applications métier. Je conçois des outils internes fiables, rapides et agréables à utiliser.",
-  city: "[Ville]",
-  email: "[ton.email@exemple.fr]",
+    "Full-stack developer, specialized in business applications. I design reliable, fast and pleasant to use internal tools.",
+  city: "Geneva",
+  country: "Switzerland",
+  availability: "Right Now",
+  email: "mattis_dev@lefranc-adam.com",
   url: "https://ton-domaine.fr", // TODO : ton vrai domaine
   year: 2026,
   links: {
-    github: "https://github.com/[pseudo]",
-    linkedin: "https://www.linkedin.com/in/[pseudo]",
+    github: "https://github.com/mattis-adam",
+    linkedin: "https://www.linkedin.com/in/mattis-lefranc-adam",
     cv: "/cv.pdf",
   },
   nav: [
-    { href: "/projets", label: "Projets" },
-    { href: "/a-propos", label: "À propos" },
+    { href: "/projets", label: "Projects" },
+    { href: "/a-propos", label: "About" },
+    { href: "/contact", label: "Contacts" },
   ],
 } as const;
