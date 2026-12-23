@@ -2,7 +2,6 @@
  * Design tokens du portfolio — source unique de vérité.
  * Le code n'utilise JAMAIS une couleur en dur : toujours un rôle (--text, --accent…).
  * Changer de thème = changer la valeur des rôles, sans toucher aux composants.
- * Valeurs : voir le design system (Graphite + accent Champagne).
  */
 
 /* Thème sombre (thème principal, conçu en premier) */
@@ -20,6 +19,15 @@
   --accent-soft: #7a6238; /* décor seulement, jamais pour du texte */
   --success: #7fbf9e;
   --error: #e08a8a;
+
+  /* Verre du header et pilule active : en sombre, on éclaircit */
+  --glass-top: rgb(255 255 255 / 0.09);
+  --glass-bottom: rgb(255 255 255 / 0.02);
+  --glass-border: rgb(255 255 255 / 0.1);
+  --glass-highlight: rgb(255 255 255 / 0.18);
+  --glass-shadow: rgb(0 0 0 / 0.35);
+  --pill: rgb(255 255 255 / 0.08);
+
   color-scheme: dark;
 }
 
@@ -37,6 +45,15 @@
   --accent-soft: #c8b48a;
   --success: #2f6b4f;
   --error: #9b2c2c;
+
+  /* Verre laiteux et pilule en ombre légère : en clair, on assombrit */
+  --glass-top: rgb(255 255 255 / 0.75);
+  --glass-bottom: rgb(255 255 255 / 0.5);
+  --glass-border: rgb(20 20 20 / 0.08);
+  --glass-highlight: rgb(255 255 255 / 0.9);
+  --glass-shadow: rgb(20 20 20 / 0.08);
+  --pill: rgb(20 20 20 / 0.07);
+
   color-scheme: light;
 }
 
