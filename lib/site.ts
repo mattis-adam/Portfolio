@@ -1,4 +1,3 @@
-/** Informations globales du site. Remplace les valeurs entre crochets. */
 export const site = {
   name: "Mattis Lefranc-Adam",
   role: "Développeur full-stack",
