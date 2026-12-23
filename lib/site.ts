@@ -15,6 +15,7 @@ export const site = {
     cv: "/cv.pdf",
   },
   nav: [
+    { href: "/", label: "􀎞" },
     { href: "/projets", label: "Projects" },
     { href: "/a-propos", label: "About" },
     { href: "/contact", label: "Contacts" },

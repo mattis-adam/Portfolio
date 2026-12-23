@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
+import { HouseIcon } from "@phosphor-icons/react";
 
 // Courbe ease-out du design system.
 const easeOut = [0.16, 1, 0.3, 1] as const;
@@ -68,9 +69,6 @@ export function Header() {
         aria-label="Main navigation"
         className="glass pointer-events-auto flex h-11 items-center gap-0.5 rounded-full py-1 pr-1.5 pl-4"
       >
-        <NextLink href="/" aria-label="Home" className="pr-3 text-sm font-medium tracking-tight">
-          M<span className="text-accent">.</span>
-        </NextLink>
 
         <div ref={conteneur} className="relative flex" onMouseLeave={() => setSurvole(null)}>
           {/* La pilule unique : on anime ses bords gauche et droit séparément. */}
@@ -102,7 +100,8 @@ export function Header() {
                   estActif || item.href === cible ? "text-text" : "text-text-secondary",
                 )}
               >
-                {item.label}
+                {item.href === "/" ? <HouseIcon size={16} weight="regular" aria-hidden /> : item.label}
+
               </NextLink>
             );
           })}
